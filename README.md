@@ -39,8 +39,8 @@
 ### 🎮 그 밖의 프로젝트
 
 #### [닷새](https://github.com/choehyuns/5days)
-- AI 에이전트를 이용한 공장 운영 게임
-- 부서별 AI의 엇갈리는 말을 듣고 공장장이 되어 결정합니다. AI는 로컬 GPU에서 돌아갑니다.
+AI 에이전트를 이용한 공장 운영 게임입니다.<br>
+공장장이 되어 부서마다 다른 AI의 이야기를 듣고, 닷새 동안 공장의 일을 결정합니다. AI는 로컬 GPU에서 돌아갑니다.
 
 <a href="https://github.com/choehyuns/5days"><img src="https://raw.githubusercontent.com/choehyuns/5days/HEAD/%EB%B0%9C%ED%91%9C/%ED%99%94%EB%A9%B4/%EB%8B%B7%EC%83%88/%EC%B2%AB%ED%99%94%EB%A9%B4.jpg" width="320" alt="브라우저 게임 「닷새」의 첫 화면"></a>
 
