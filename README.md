@@ -13,9 +13,8 @@
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
 </p>
 
-<p align="center">
-  <img src="assets/line.svg" width="830" alt="수주, 생산, 재고, 출하로 이어지는 라인을 상자가 지나가는 그림">
-</p>
+<!-- devgarden:start -->
+<!-- devgarden:end -->
 
 ---
 
