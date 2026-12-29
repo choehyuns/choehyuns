@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>ERP / MES Developer</b><br>
-  제조업체 ERP/MES 구축 프로젝트 경험
+  제조업체 ERP/MES · 스마트 팩토리 구축 프로젝트 경험
 </p>
 
 <p align="center">
