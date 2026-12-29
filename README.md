@@ -1,7 +1,7 @@
 <h1 align="center">choehyuns</h1>
 
 <p align="center">
-  <b>ERP / MES Developer</b><br>
+  <b>ERP / MES · Smart Factory Developer</b><br>
   제조업체 ERP/MES · 스마트 팩토리 구축 프로젝트 경험
 </p>
 
