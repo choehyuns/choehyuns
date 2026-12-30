@@ -16,7 +16,7 @@
 <!-- devgarden:start -->
 <img src="devgarden/garden.gif" width="100%" alt="choehyuns's DevGarden: Stage 2 Sprout" />
 
-<sub>🌱 Stage 2 · Sprout · Lv 16 · ✨ fresh blooms today · 2-day best streak · 3 repos</sub>
+<sub>🌱 Stage 2 · Sprout · Lv 17 · ✨ fresh blooms today · 2-day best streak · 5 repos</sub>
 <!-- devgarden:end -->
 
 ---
