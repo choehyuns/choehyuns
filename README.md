@@ -24,8 +24,10 @@ WHERE  name = 'choehyuns';
 
 ```text
 🏭 ERP / MES   Sales Order ─▶ Production ─▶ Inventory ─▶ Shipping
+                                                ▲
+🏷️ RFID        Tag Printing ─▶ In / Out, Count ─┘
+
 👥 HR          Attendance ─▶ Leave ─▶ Payroll ─▶ Year-end Tax
-🏷️ RFID        Tag Printing ─▶ In / Out ─▶ Stocktaking
 ```
 
 🖥️ **200+** HR screens<br>
