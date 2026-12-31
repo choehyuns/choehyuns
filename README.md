@@ -23,28 +23,29 @@ WHERE  name = 'choehyuns';
 ### 📊 GitHub Activity
 
 <!-- stats:start -->
-📝 **108** commits in public repositories<br>
+🏆 **116** contributions in the last year<br>
+📝 **110** commits in public repositories<br>
 📦 **5** public repositories
 
 **🌆 Mostly coding in the daytime**
 
 ```text
-🌞 Morning         19 commits    ████░░░░░░░░░░░░░░░░░░░░░   17.6 %
-🌆 Daytime         85 commits    ████████████████████░░░░░   78.7 %
-🌃 Evening         4 commits     █░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
+🌞 Morning         19 commits    ████░░░░░░░░░░░░░░░░░░░░░   17.3 %
+🌆 Daytime         87 commits    ████████████████████░░░░░   79.1 %
+🌃 Evening         4 commits     █░░░░░░░░░░░░░░░░░░░░░░░░    3.6 %
 🌙 Night           0 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
 **📅 Most productive on Tuesday**
 
 ```text
-Monday            4 commits     █░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
-Tuesday           39 commits    █████████░░░░░░░░░░░░░░░░   36.1 %
-Wednesday         27 commits    ██████░░░░░░░░░░░░░░░░░░░   25.0 %
-Thursday          35 commits    ████████░░░░░░░░░░░░░░░░░   32.4 %
+Monday            4 commits     █░░░░░░░░░░░░░░░░░░░░░░░░    3.6 %
+Tuesday           39 commits    █████████░░░░░░░░░░░░░░░░   35.5 %
+Wednesday         27 commits    ██████░░░░░░░░░░░░░░░░░░░   24.5 %
+Thursday          37 commits    ████████░░░░░░░░░░░░░░░░░   33.6 %
 Friday            1 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    0.9 %
 Saturday          0 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
-Sunday            2 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    1.9 %
+Sunday            2 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    1.8 %
 ```
 
 **💻 Mostly coding in Python**
