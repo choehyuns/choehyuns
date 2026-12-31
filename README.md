@@ -13,11 +13,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
 </p>
 
-<!-- devgarden:start -->
-<img src="devgarden/garden.gif" width="100%" alt="choehyuns's DevGarden: Stage 2 Sprout" />
-
-<sub>🌱 Stage 2 · Sprout · Lv 17 · ✨ fresh blooms today · 2-day best streak · 5 repos</sub>
-<!-- devgarden:end -->
+<a href="https://github.com/choehyuns?tab=repositories"><img src="night-city/city.svg" width="100%" alt="공개 저장소가 건물로 나오는 밤 도시"></a>
 
 ---
 
@@ -75,7 +71,3 @@ AI 에이전트를 이용한 공장 운영 게임<br>
 **Local LLM** · 로컬 GPU로 구동하는 언어 모델<br>
 **Automation** · 반복되는 업무를 줄이는 도구<br>
 **Physical AI** · 제조 현장에서 움직이는 로봇
-
----
-
-<a href="https://github.com/choehyuns?tab=repositories"><img src="night-city/city.svg" width="100%" alt="공개 저장소가 건물로 나오는 밤 도시"></a>
