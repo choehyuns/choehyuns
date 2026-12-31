@@ -53,4 +53,5 @@ AI 에이전트를 이용한 공장 운영 게임<br>
 
 **Manufacturing AI** · 생산, 재고, 품질 데이터에 AI 에이전트 적용<br>
 **Local LLM** · 로컬 GPU로 구동하는 언어 모델<br>
-**Automation** · 반복되는 업무를 줄이는 도구
+**Automation** · 반복되는 업무를 줄이는 도구<br>
+**Physical AI** · 제조 현장에서 움직이는 로봇
