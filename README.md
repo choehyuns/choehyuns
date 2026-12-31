@@ -20,6 +20,17 @@ WHERE  name = 'choehyuns';
 -- fun_fact      : scariest words I hear: "But it worked in Excel."
 ```
 
+### 📊 What I've Built
+
+```text
+🏭 ERP / MES   Sales Order ─▶ Production ─▶ Inventory ─▶ Shipping
+👥 HR          Attendance ─▶ Leave ─▶ Payroll ─▶ Year-end Tax
+🏷️ RFID        Tag Printing ─▶ In / Out ─▶ Stocktaking
+```
+
+🖥️ **200+** HR screens<br>
+🗄️ **800+** stored procedures
+
 ---
 
 ### 💼 업무 이력
