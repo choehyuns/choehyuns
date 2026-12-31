@@ -6,14 +6,18 @@
 </p>
 
 ```sql
-SELECT experience, stack, interests, side_projects
+SELECT *
 FROM   developers
 WHERE  name = 'choehyuns';
 
 -- experience    : ERP/MES, HR, RFID Inventory
 -- stack         : C#, MSSQL, Classic ASP, JavaScript, Python
--- interests     : Manufacturing AI, Local LLM, Automation, Physical AI
+-- interests     : Manufacturing AI, Local LLM, Automation
+-- learning      : Physical AI
 -- side_projects : 5days, wedding-photo-pick, photo-people
+-- ask_me_about  : manufacturing workflows, payroll, local LLMs & AI agents
+-- work_style    : see the floor, build it, dig until it fits, automate the rest
+-- fun_fact      : scariest words I hear: "But it worked in Excel."
 ```
 
 ---
