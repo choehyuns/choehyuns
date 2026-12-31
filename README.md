@@ -5,8 +5,6 @@
   제조업체 ERP/MES · 스마트 팩토리 구축 프로젝트 경험
 </p>
 
-<a href="https://github.com/choehyuns?tab=repositories"><img src="night-city/city.svg" width="100%" alt="공개 저장소가 건물로 나오는 밤 도시"></a>
-
 ```sql
 SELECT role, experience, stack, interests, side_projects
 FROM   developers
