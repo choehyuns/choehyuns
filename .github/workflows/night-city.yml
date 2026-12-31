@@ -4,7 +4,7 @@ name: Night city
 
 on:
   schedule:
-    - cron: "37 15 * * *" # 매일 한국 시간 0시 37분 (정원 갱신 20분 뒤)
+    - cron: "37 15 * * *" # 매일 한국 시간 0시 37분
   workflow_dispatch:
   push:
     paths: [.github/workflows/night-city.yml]
@@ -36,7 +36,7 @@ jobs:
           import { writeFileSync } from 'node:fs';
           import { gather } from './toybox/src/github.mjs';
           import { PICTURES, speak } from './toybox/src/box.mjs';
-          const data = await gather(process.env.GITHUB_REPOSITORY_OWNER, process.env.GITHUB_TOKEN, 'Asia/Seoul');
+          const data = await gather(process.env.GITHUB_REPOSITORY_OWNER, process.env.GITHUB_TOKEN, 'Asia/Seoul', null, 'choehyuns');
           console.log(data.repos.slice(0, 6).map((r) => r.name).join(', '));
           writeFileSync('out/city.svg', PICTURES.find((p) => p.id === 'city').draw(data, speak('en')));
           JS
