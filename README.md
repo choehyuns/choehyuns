@@ -5,15 +5,19 @@
   제조업체 ERP/MES · 스마트 팩토리 구축 프로젝트 경험
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C%23-512BD4" alt="C#">
-  <img src="https://img.shields.io/badge/MSSQL-CC2927" alt="MSSQL">
-  <img src="https://img.shields.io/badge/Classic%20ASP-0078D4" alt="Classic ASP">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-</p>
-
 <a href="https://github.com/choehyuns?tab=repositories"><img src="night-city/city.svg" width="100%" alt="공개 저장소가 건물로 나오는 밤 도시"></a>
+
+```sql
+SELECT role, experience, stack, interests, side_projects
+FROM   developers
+WHERE  name = 'choehyuns';
+
+-- role          : ERP / MES · Smart Factory Developer
+-- experience    : ERP/MES, HR, RFID Inventory
+-- stack         : C#, MSSQL, Classic ASP, JavaScript, Python
+-- interests     : Manufacturing AI, Local LLM, Automation, Physical AI
+-- side_projects : 5days, wedding-photo-pick, photo-people
+```
 
 ---
 
@@ -62,12 +66,3 @@ AI 에이전트를 이용한 공장 운영 게임<br>
 단체·행사 사진을 얼굴로 묶어 사람별 폴더로 나누는 도구<br>
 얼굴 분석은 내 컴퓨터 안에서 처리
 </dd></dl>
-
----
-
-### 🔭 관심 분야
-
-**Manufacturing AI** · 생산, 재고, 품질 데이터에 AI 에이전트 적용<br>
-**Local LLM** · 로컬 GPU로 구동하는 언어 모델<br>
-**Automation** · 반복되는 업무를 줄이는 도구<br>
-**Physical AI** · 제조 현장에서 움직이는 로봇
