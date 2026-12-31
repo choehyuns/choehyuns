@@ -64,7 +64,7 @@ Includes a tag printing program
 #### ■ [5days (닷새)](https://github.com/choehyuns/5days)
 <dl><dd>
 A factory management game built with AI agents<br>
-As plant manager, hear out AI heads of sales, production and quality who never agree, and keep the factory running for five days<br>
+Run the plant for five days with AI heads of sales, production and quality who never agree<br>
 Their words and decisions come from a local LLM<br><br>
 <a href="https://github.com/choehyuns/5days"><img src="https://raw.githubusercontent.com/choehyuns/5days/HEAD/%EB%B0%9C%ED%91%9C/%ED%99%94%EB%A9%B4/%EB%8B%B7%EC%83%88/%EC%B2%AB%ED%99%94%EB%A9%B4.jpg" width="320" alt="Title screen of the browser game 5days"></a>
 </dd></dl>
