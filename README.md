@@ -6,11 +6,10 @@
 </p>
 
 ```sql
-SELECT role, experience, stack, interests, side_projects
+SELECT experience, stack, interests, side_projects
 FROM   developers
 WHERE  name = 'choehyuns';
 
--- role          : ERP / MES · Smart Factory Developer
 -- experience    : ERP/MES, HR, RFID Inventory
 -- stack         : C#, MSSQL, Classic ASP, JavaScript, Python
 -- interests     : Manufacturing AI, Local LLM, Automation, Physical AI
