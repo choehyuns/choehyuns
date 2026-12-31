@@ -1,0 +1,81 @@
+# 공개 저장소가 건물로 나오는 밤 도시 그림을 매일 밤 새로 그린다
+# commit-toybox v1.0.0 의 그림 코드 중 city 하나만 쓴다 (방문자 게임·별도 브랜치·이슈 권한은 쓰지 않음)
+name: Night city
+
+on:
+  schedule:
+    - cron: "37 15 * * *" # 매일 한국 시간 0시 37분 (정원 갱신 20분 뒤)
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/night-city.yml]
+
+permissions: {}
+
+concurrency: night-city
+
+jobs:
+  # 그림을 그린다. 저장소를 읽을 수만 있다.
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: adabana-saki/commit-toybox
+          ref: 8e57387741c4d28545546240fad79a892609a8fd # v1.0.0
+          path: toybox
+          persist-credentials: false
+      - name: Draw the city
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out
+          cat > draw.mjs <<'JS'
+          import { writeFileSync } from 'node:fs';
+          import { gather } from './toybox/src/github.mjs';
+          import { PICTURES, speak } from './toybox/src/box.mjs';
+          const data = await gather(process.env.GITHUB_REPOSITORY_OWNER, process.env.GITHUB_TOKEN, 'Asia/Seoul');
+          console.log(data.repos.slice(0, 6).map((r) => r.name).join(', '));
+          writeFileSync('out/city.svg', PICTURES.find((p) => p.id === 'city').draw(data, speak('en')));
+          JS
+          node draw.mjs
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: city
+          retention-days: 1
+          if-no-files-found: error
+          path: out/city.svg
+
+  # 결과를 커밋한다. 쓰기 권한이 있지만 외부 코드는 실행하지 않는다.
+  publish:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: city
+          path: ${{ runner.temp }}/city
+      - name: Check the picture, then commit only if it changed
+        env:
+          SRC: ${{ runner.temp }}/city/city.svg
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          [ -f "$SRC" ] && [ ! -L "$SRC" ] || fail "city.svg is missing"
+          [ "$(stat -c %s "$SRC")" -lt 1048576 ] || fail "city.svg is larger than 1 MB"
+          [ "$(head -c 5 "$SRC")" = "<svg " ] || fail "city.svg is not an SVG"
+          if grep -qiE '<(script|foreignObject|iframe|a)[ />]|javascript:|[[:space:]]on[a-z]+=|href="[^#]' "$SRC"; then fail "city.svg contains active content"; fi
+          mkdir -p night-city
+          cp "$SRC" night-city/city.svg
+          git add -- night-city/city.svg
+          if git diff --cached --quiet; then echo "No change today."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: 밤 도시 그림 갱신"
+          git push || { git pull --rebase && git push; }
