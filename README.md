@@ -20,18 +20,40 @@ WHERE  name = 'choehyuns';
 -- fun_fact      : scariest words I hear: "But it worked in Excel."
 ```
 
-### 📊 What I've Built
+### 📊 GitHub Activity
+
+<!-- stats:start -->
+📝 **108** commits in public repositories<br>
+📦 **5** public repositories
+
+**🌆 Mostly coding in the daytime**
 
 ```text
-🏭 ERP / MES   Sales Order ─▶ Production ─▶ Inventory ─▶ Shipping
-                                                ▲
-🏷️ RFID        Tag Printing ─▶ In / Out, Count ─┘
-
-👥 HR          Attendance ─▶ Leave ─▶ Payroll ─▶ Year-end Tax
+🌞 Morning         19 commits    ████░░░░░░░░░░░░░░░░░░░░░   17.6 %
+🌆 Daytime         85 commits    ████████████████████░░░░░   78.7 %
+🌃 Evening         4 commits     █░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
+🌙 Night           0 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
 ```
 
-🖥️ **200+** HR screens<br>
-🗄️ **800+** stored procedures
+**📅 Most productive on Tuesday**
+
+```text
+Monday            4 commits     █░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
+Tuesday           39 commits    █████████░░░░░░░░░░░░░░░░   36.1 %
+Wednesday         27 commits    ██████░░░░░░░░░░░░░░░░░░░   25.0 %
+Thursday          35 commits    ████████░░░░░░░░░░░░░░░░░   32.4 %
+Friday            1 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    0.9 %
+Saturday          0 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    0.0 %
+Sunday            2 commits     ░░░░░░░░░░░░░░░░░░░░░░░░░    1.9 %
+```
+
+**💻 Mostly coding in Python**
+
+```text
+Python            3 repos       ███████████████████░░░░░░   75.0 %
+Jupyter Notebook  1 repos       ██████░░░░░░░░░░░░░░░░░░░   25.0 %
+```
+<!-- stats:end -->
 
 ---
 
