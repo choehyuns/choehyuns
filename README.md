@@ -42,7 +42,8 @@
 
 #### [닷새](https://github.com/choehyuns/5days)
 AI 에이전트를 이용한 공장 운영 게임<br>
-공장장이 되어 부서마다 말이 다른 AI들 사이에서 닷새를 버티는 이야기, AI는 로컬 GPU로 구동
+영업, 생산, 품질부장 AI의 엇갈린 의견을 듣고, 공장장이 되어 닷새 동안 공장을 지키는 이야기<br>
+부장들의 말과 판단은 로컬 LLM으로 구현
 
 <a href="https://github.com/choehyuns/5days"><img src="https://raw.githubusercontent.com/choehyuns/5days/HEAD/%EB%B0%9C%ED%91%9C/%ED%99%94%EB%A9%B4/%EB%8B%B7%EC%83%88/%EC%B2%AB%ED%99%94%EB%A9%B4.jpg" width="320" alt="브라우저 게임 「닷새」의 첫 화면"></a>
 
